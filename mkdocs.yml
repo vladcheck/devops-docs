@@ -1,0 +1,13 @@
+site_name: DevOps Operations Handbook
+site_description: Учебная документация по проверке и публикации изменений
+site_author: "Валекжанин В.С."
+repo_name: vladcheck/devops-docs
+repo_url: https://github.com/vladcheck/devops-docs
+theme:
+  name: mkdocs
+locale: ru
+
+nav:
+  - Главная: index.md
+  - Эксплуатация: runbook.md
+  - Журнал инцидентов: incidents.md
