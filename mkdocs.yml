@@ -5,7 +5,7 @@ repo_name: vladcheck/devops-docs
 repo_url: https://github.com/vladcheck/devops-docs
 theme:
   name: mkdocs
-locale: ru
+  locale: ru
 
 nav:
   - Главная: index.md
